@@ -3,7 +3,7 @@ local games = {
     [6739698191] = "https://flowauth.net/v1/loaders/e79196fd71f203162a9ccffa3a8d30eb.lua",
     [93978595733734] = "https://flowauth.net/v1/loaders/e79196fd71f203162a9ccffa3a8d30eb.lua",
     [107778070777162] = "https://flowauth.net/v1/loaders/823bce0b5a6bcc8ed52f38aa12d0e581.lua",
-    [9534705677] = "https://raw.githubusercontent.com/menghub-premium/hub/refs/heads/main/SniperArena.lua",
+    [9534705677] = "https://flowauth.net/v1/loaders/00a93bbb0847d268a30d9f2294f4b427.lua",
 }
 
 local currentPlaceID = game.PlaceId
